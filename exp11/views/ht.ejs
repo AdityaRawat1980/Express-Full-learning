@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Welcome to Exp11 View</h1>
+    <p>This is a sample EJS template.</p>
+    <table border="1">
+        <tr>
+            <td>Item</td>
+            <td>qty</td>
+            <td>size</td>
+            <td>status</td>
+        </tr>
+        <% result.forEach(result=>{%>
+            <tr>
+                <td><%= result.item %></td>
+                <td><%= result.qty %></td>
+                <td><%= result.size %></td>
+                <td><%= result.status %></td>
+            </tr>
+        <%})%> 
+    </table>
+</body>
+</html>

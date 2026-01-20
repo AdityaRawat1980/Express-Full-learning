@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: aliceblue;
+    background-color: rgb(34, 40, 40);
+    padding: 5px 10px;
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+.nav-links{
+    width: 25%;
+    display: flex;
+    text-decoration:none;
+    list-style-type: none;
+    list-style: none;
+    color: aliceblue;
+    align-items: center;
+    justify-content: space-around;
+}
+.nav-links a{
+    color: aliceblue;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-links a:hover{
+    color: #a1a4a7;
+}
